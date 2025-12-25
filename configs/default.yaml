@@ -1,0 +1,37 @@
+seed: 7
+openai_temperature: 0.6
+
+supervisor:
+  enabled: true
+  max_iterations: 1   
+
+
+concurrency:
+  max_workers: 4
+
+
+structure:
+  - name: intro
+    bars: 4
+  - name: verse
+    bars: 8
+  - name: chorus
+    bars: 8
+  - name: bridge
+    bars: 4
+  - name: chorus
+    bars: 8
+
+style_hints:
+  synth-pop:
+    tempo_bpm: [112, 128]
+    drum_density: 0.75
+    bass_busy: 0.55
+  lo-fi:
+    tempo_bpm: [70, 92]
+    drum_density: 0.55
+    bass_busy: 0.35
+  trap:
+    tempo_bpm: [120, 160]
+    drum_density: 0.85
+    bass_busy: 0.75
